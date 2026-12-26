@@ -1,0 +1,8 @@
+# Compile four numbers to rand.nbo
+(rand 4 -9 8 7 -2)
+
+# Compile four more numbers to rand.nbo
+(rand 4 -2 -9 8 7)
+
+# Compile four final numbers to rand.nbo
+(rand 4 7 -2 -9 8)
