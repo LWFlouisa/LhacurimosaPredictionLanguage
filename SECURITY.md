@@ -11,7 +11,7 @@ Currently repository and releases are preparing for version 0.0.2
 
 ## Reporting a Vulnerability
 
-Note that "vulnerabilities" outside of the intended scope of Interactive Fiction and Gamedev will be not applied. Nore can I assure that this program will work outside of that purpose.
+Note that bugs / exploits outside of the intended scope of Stealth based Interactive Fiction and Gamedev will be not applied. Nore can I assure that this program will work outside of that purpose.
 
 Do not report vulnerabilities if created by an LLM, whether open or closed weight. However, feel free to use Evolutionary Algorithms, Naive Bayes, and other types of machine learning that do not involve deep learning. In fact what could be fun is using my softwares ML to find areas the games break.
 
