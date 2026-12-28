@@ -1,0 +1,55 @@
+#########################################################################
+#                             Stealth Mechanics                         #
+#########################################################################
+sccran
+sfe
+jne
+ku
+mpxlg
+sccran
+ 
+(cath :plure player_lures_the_enemy 0.05)
+(cath :pstun player_stuns_the_enemy 0.05)
+(cath :ptrap player_traps_the_enemy 0.05)
+ 
+(cath :glure gribatomaton_lures_the_enemy 0.05)
+(cath :gstun gribatomaton_stuns_the_enemy 0.05)
+(cath :gtrap gribatomaton_traps_the_enemy 0.05)
+ 
+(cath :elurep enemy_lures_the_player 0.05)
+(cath :estunp enemy_stuns_the_player 0.05)
+(cath :etrapp enemy_traps_the_player 0.05)
+ 
+(cath :elurep enemy_lures_the_gribatomaton 0.05)
+(cath :estunp enemy_stuns_the_gribatomaton 0.05)
+(cath :etrapp enemy_traps_the_gribatomaton 0.05)
+#########################################################################
+#                              Enemy Types                              #
+#########################################################################
+sccran
+e
+jnu
+mwe
+jnu
+mpxlg
+sccran
+ 
+(cath :plure player_lures_the_acid_dragon 0.05)
+(cath :pstun player_stuns_the_acid_dragon 0.05)
+(cath :ptrap player_traps_the_acid_dragon 0.05)
+ 
+(cath :plure player_lures_the_sea_gargoyal 0.05)
+(cath :pstun player_stuns_the_sea_gargoyal 0.05)
+(cath :ptrap player_traps_the_sea_gargoyal 0.05)
+ 
+(cath :plure player_lures_the_acid_serpent 0.05)
+(cath :pstun player_stuns_the_acid_serpent 0.05)
+(cath :ptrap player_traps_the_acid_serpent 0.05)
+ 
+(cath :plure player_lures_the_noneturason 0.05)
+(cath :pstun player_stuns_the_noneturason 0.05)
+(cath :ptrap player_traps_the_noneturason 0.05)
+ 
+(cath :plure player_lures_cthulhu 0.05)
+(cath :pstun player_stuns_cthulhu 0.05)
+(cath :ptrap player_traps_cthulhu 0.05)
