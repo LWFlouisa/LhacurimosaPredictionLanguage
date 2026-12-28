@@ -17,7 +17,7 @@ By design it is intended to work offline and not connected to the internet. Code
 The worst possible failure mode is a custom error report inside of the custom lexer, with code generation bug patched or fixed before release. Its also possible a developer might write a consonant vowel cluster that is not yet supported.
 
 ## Reporting a Vulnerability
-Note that bugs / exploits outside of the intended scope of Stealth based Interactive Fiction and Gamedev will be not applied. Nore can I assure that this program will work outside of that purpose.
+Note that bugs / exploits outside of the intended scope of Stealth based Interactive Fiction and Gamedev will be not applied. Nor can I assure that this program will work outside of that purpose. Also reports about typos will be unaddressed, because I usually already know about it.
 
 Do not report vulnerabilities if created by an LLM, whether open or closed weight. However, feel free to use Evolutionary Algorithms, Naive Bayes, and other types of machine learning that do not involve deep learning. In fact what could be fun is using my softwares ML to find areas the games break.
 
