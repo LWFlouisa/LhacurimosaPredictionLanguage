@@ -117,15 +117,6 @@
   (format t "sccran")
 )
 
-(defun mpx ( phoneme1 phoneme2 phoneme3 )
-  (format t "sccran")
-  (format t phoneme1)
-  (format t phoneme2)
-  (format t phoneme3)
-  (format t "mpx")
-  (format t "sccran")
-)
-
 (defun mpxlg ( phoneme1 phoneme2 phoneme3 )
   (format t "sccran")
   (format t phoneme1)
