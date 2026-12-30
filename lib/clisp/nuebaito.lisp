@@ -88,6 +88,166 @@
 )
 
 #| ################################################################### |#
+#|                           Grammar Patterns                          |#
+#| ################################################################### |#
+(defun osv (o s v)
+  (format t "(osv ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t v)
+)
+
+(defun sov (s o v)
+  (format t "(sov ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t v)
+
+  (format t ")")
+)
+
+(defun vos (v o s)
+  (format t "(vos ")
+
+  (format t v)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t ")")
+)
+
+(defun vos (v s o)
+  (format t "(vso ")
+
+  (format t v)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t ")")
+)
+
+#| ################################################################### |#
+#|                             List Types                              |#
+#| ################################################################### |#
+(defun posv (o s v)
+  (format t "(pgramo ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t v)
+)
+
+(defun psov (s o v)
+  (format t "(pgrams ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t v)
+
+  (format t ")")
+)
+
+(defun pvos (v o s)
+  (format t "(pgramv ")
+
+  (format t v)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t ")")
+)
+
+(defun nosv (o s v)
+  (format t "(ntupeo ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t v)
+)
+
+(defun nsov (s o v)
+  (format t "(ntupes ")
+
+  (format t s)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t v)
+
+  (format t ")")
+)
+
+(defun nvos (v o s)
+  (format t "(ntupev ")
+
+  (format t v)
+
+  (format t " ")
+
+  (format t o)
+
+  (format t " ")
+
+  (format t s)
+
+  (format t ")")
+)
+
+#| ################################################################### |#
 #|                                 MPX                                 |#
 #| ################################################################### |#
 (defun enc ( phoneme1 phoneme2 phoneme3 )
