@@ -47,3 +47,12 @@ function ristomlg() {
 
   ./bin/ristoms/ristomlg "$1"
 }
+
+#####################################################################################
+#                                Obelisk Interpreter                                #
+#####################################################################################
+function obescript() {
+  local statement=$1
+
+  ./bin/obelisk/obelisk_script "$1"
+}
