@@ -1,0 +1,11 @@
+sccran
+:bananas this_is_a_banana
+:bananas this_is_a_banana
+:dog this_is_three_dogs
+:bananas this_is_a_banana
+:gerbils this_is_a_gerbil
+:gerbils this_is_a_gerbil
+:gerbils this_is_a_gerbil
+:gerbils this_is_a_gerbil
+:gerbils this_is_a_gerbil
+:cat this_is_three_cats
